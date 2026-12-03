@@ -1,0 +1,20 @@
+Company: ABC Financial Services, Inc. (FICTIONAL - for testing only)
+Policy: Vendor Security Policy
+Policy ID: POL-VEN-004
+Version: 2025
+Effective date: 2025-06-01
+Owner: Chief Information Security Officer
+Access level: internal
+---
+1. Purpose
+This policy sets security requirements for vendors that work with ABC.
+
+2. Vendor Due Diligence
+2.1 Before signing a contract, ABC reviews the security controls of every vendor that will access customer information.
+
+3. Breach Notification
+3.1 Vendors that access customer information must notify ABC within 5 business days after becoming aware of a security breach affecting ABC's customer information.
+3.2 Vendor contracts must include this notification requirement.
+
+4. Monitoring
+4.1 ABC reviews high-risk vendors once a year.

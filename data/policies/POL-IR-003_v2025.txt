@@ -1,0 +1,22 @@
+Company: ABC Financial Services, Inc. (FICTIONAL - for testing only)
+Policy: Incident Response Program
+Policy ID: POL-IR-003
+Version: 2025
+Effective date: 2025-06-01
+Owner: Chief Information Security Officer
+Access level: confidential
+---
+1. Purpose
+This document describes ABC's written incident response program for unauthorized access to or use of customer information.
+
+2. Program Steps
+2.1 Detect: The Security Operations team monitors systems 24/7 for unauthorized access.
+2.2 Assess: The CISO assesses the nature and scope of each incident and identifies the customer information systems and types of customer information involved.
+2.3 Contain: The Security Operations team takes steps to contain and control the incident to prevent further unauthorized access or use.
+2.4 Notify: Customer notification follows POL-PRV-002. Investor disclosure follows POL-CYB-001.
+
+3. Scope
+3.1 This program covers incidents involving customer information stored in ABC's own systems only. Incidents at outside vendors and service providers are not covered by this program.
+
+4. Testing
+4.1 The program is tested once a year with a tabletop exercise.

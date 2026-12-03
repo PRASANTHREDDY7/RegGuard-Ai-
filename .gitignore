@@ -4,3 +4,4 @@ __pycache__/
 .env
 data/sec/
 .DS_Store
+data/qdrant_db/

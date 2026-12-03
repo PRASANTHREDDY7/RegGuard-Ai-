@@ -1,0 +1,24 @@
+Company: ABC Financial Services, Inc. (FICTIONAL - for testing only)
+Policy: Cybersecurity Incident Disclosure Policy
+Policy ID: POL-CYB-001
+Version: 2023
+Effective date: 2023-03-01
+Owner: IT Director
+Access level: internal
+---
+1. Purpose
+This policy explains how ABC Financial Services discloses cybersecurity incidents to investors.
+
+2. Scope
+This policy applies to ABC Financial Services, Inc. and all subsidiaries, including ABC Securities LLC.
+
+3. Definitions
+3.1 A "cybersecurity incident" is any unauthorized event that affects the confidentiality, integrity or availability of ABC's information systems or data.
+
+4. Incident Disclosure
+4.1 The IT Director decides whether a cybersecurity incident is material.
+4.2 Material cybersecurity incidents must be publicly disclosed within 10 business days of determining materiality.
+4.3 The Legal department reviews every public disclosure before release.
+
+5. Board Oversight
+5.1 The IT Director reports on cybersecurity risks to the Board of Directors once a year.

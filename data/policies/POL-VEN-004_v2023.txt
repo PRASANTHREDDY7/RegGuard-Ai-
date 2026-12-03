@@ -1,0 +1,13 @@
+Company: ABC Financial Services, Inc. (FICTIONAL - for testing only)
+Policy: Vendor Security Policy
+Policy ID: POL-VEN-004
+Version: 2023
+Effective date: 2023-03-01
+Owner: IT Director
+Access level: internal
+---
+1. Purpose
+This policy sets security requirements for vendors that work with ABC.
+
+2. Breach Notification
+2.1 Vendors must notify ABC promptly of any security breach.

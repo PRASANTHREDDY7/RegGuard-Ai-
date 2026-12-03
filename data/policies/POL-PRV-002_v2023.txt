@@ -1,0 +1,21 @@
+Company: ABC Financial Services, Inc. (FICTIONAL - for testing only)
+Policy: Customer Data Breach Notification Policy
+Policy ID: POL-PRV-002
+Version: 2023
+Effective date: 2023-03-01
+Owner: IT Director
+Access level: internal
+---
+1. Purpose
+This policy explains when and how ABC Securities LLC notifies customers after a data breach.
+
+2. Scope
+This policy applies to ABC Securities LLC, the broker-dealer subsidiary of ABC Financial Services, Inc.
+
+3. Definitions
+3.1 "Customer information" means any record containing nonpublic personal information about a customer.
+
+4. Customer Notification
+4.1 The IT department decides whether customers should be notified after a data breach.
+4.2 Customers are notified only if the IT department believes harm is likely.
+4.3 When notification is required, affected customers are notified within 60 days.

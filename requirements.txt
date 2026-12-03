@@ -6,3 +6,9 @@ sentence-transformers
 qdrant-client
 ollama
 ipykernel
+langchain-community
+langchain-text-splitters
+lxml
+langchain-huggingface
+langchain-qdrant
+langchain_ollama
