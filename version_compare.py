@@ -1,7 +1,7 @@
 import difflib
-from langchain_ollama import ChatOllama
 import config
-llm = ChatOllama(model=config.LLM_MODEL, temperature=0, reasoning=False)
+from llm import get_llm
+llm = get_llm()
 def find_changes(policy_id):
     old = (config.POLICY_FOLDER / f"{policy_id}_v2023.txt").read_text().splitlines()
     new = (config.POLICY_FOLDER / f"{policy_id}_v2025.txt").read_text().splitlines()
@@ -14,7 +14,7 @@ def explain_changes(changes):
     List the important changes in plain English, one per line, like:
     - Deadline: 10 business days -> 4 business days
     Use only the lines above."""
-    return llm.invoke(prompt).content
+    return llm.invoke(prompt).text
 if __name__ == "__main__":
     changes = find_changes("POL-CYB-001")
     print("=== Exact changes (difflib) ===")

@@ -1,11 +1,10 @@
 
-from langchain_ollama import ChatOllama
+from llm import get_llm
 import config
 from search import retriever
 
 retriever.search_kwargs = {"k": 15}   # look at more results
-
-llm = ChatOllama(model=config.LLM_MODEL, temperature=0, reasoning=False)
+llm = get_llm()
 
 
 def check_gap(policy_line):
@@ -26,7 +25,7 @@ Answer GAP only if the policy allows something the SEC rules do not allow
 If the policy matches the SEC rules, answer OK, even if it has less detail.
 Start your answer with GAP or OK, then give one short reason."""
 
-    return llm.invoke(prompt).content
+    return llm.invoke(prompt).text
 
 
 if __name__ == "__main__":

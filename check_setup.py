@@ -37,22 +37,18 @@ if similar <= different:
     sys.exit(1)
 print("   PASS\n")
 
-# ---------- Check 4: Local LLM ----------
-print("4. Asking the local LLM...")
-import ollama
+
+print("4. Asking the local LLM (Ollama)...")
+from llm import get_llm
 
 try:
-    reply = ollama.chat(
-        model=config.LLM_MODEL,
-        messages=[{"role": "user", "content": "Reply with exactly one word: ready"}],
-        think=False,
-    )
+    reply = get_llm().invoke("Reply with exactly one word: ready")
 except Exception as error:
     print("   FAIL:", error)
     print("   Is the Ollama app open?")
     sys.exit(1)
 
-print("   LLM said:", reply.message.content.strip())
+print("   LLM said:", reply.text.strip())
 print("   PASS\n")
 
 print("All 4 checks passed!\n")

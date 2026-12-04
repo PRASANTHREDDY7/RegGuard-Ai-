@@ -14,3 +14,4 @@ langchain-qdrant
 langchain_ollama
 rank_bm25
 streamlit
+langchain-google-genai

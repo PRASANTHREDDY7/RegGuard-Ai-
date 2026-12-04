@@ -21,7 +21,7 @@ Rewrite the follow-up question so it makes sense on its own, without the convers
 In questions, "we", "our" and "us" mean ABC Financial Services.
 Follow-up question: {question}
 Reply with only the rewritten question."""
-    return llm.invoke(prompt).content.strip()
+    return llm.invoke(prompt).text.strip()
 
 
 # ---------- Helper 2: answer from the found chunks ----------
@@ -40,7 +40,7 @@ Context:
 {context}
 
 Question: {question}"""
-    return llm.invoke(prompt).content
+    return llm.invoke(prompt).text
 
 # ---------- Page ----------
 st.set_page_config(page_title="RegGuard AI", page_icon="🛡️")

@@ -1,16 +1,11 @@
 
 from pathlib import Path
-from langchain_ollama import ChatOllama
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from search import retriever
-import config
+from llm import get_llm
 
-llm = ChatOllama(
-    model=config.LLM_MODEL,
-    temperature=0,
-    reasoning=False,
-)
+llm = get_llm()
 
 prompt = ChatPromptTemplate.from_template("""
 You are a compliance assistant.
