@@ -1,12 +1,16 @@
 
 from pathlib import Path
+import torch
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_qdrant import QdrantVectorStore
 import config
 
+# Apple GPU on a Mac, normal CPU everywhere else (like inside Docker)
+DEVICE = "mps" if torch.backends.mps.is_available() else "cpu"
+
 embeddings = HuggingFaceEmbeddings(
     model_name=config.EMBEDDING_MODEL,
-    model_kwargs={"device": "mps"},
+    model_kwargs={"device": DEVICE},
     encode_kwargs={"normalize_embeddings": True},
 )
 

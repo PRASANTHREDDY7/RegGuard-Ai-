@@ -1,0 +1,22 @@
+services:
+
+  ollama:                          # box 1: the LLM
+    image: ollama/ollama           # ready-made Ollama box from Docker Hub
+    volumes:
+      - ollama_models:/root/.ollama   # keep downloaded models between restarts
+
+  app:                             # box 2: our app
+    build: .                       # build it from our Dockerfile
+    ports:
+      - "8501:8501"                # your Mac's port 8501 -> the box's port 8501
+    environment:
+      - OLLAMA_URL=http://ollama:11434   # find Ollama in the other box
+      - LLM_MODEL=qwen3:4b-instruct           # smaller model (see below)
+    volumes:
+      - hf_cache:/root/.cache/huggingface   # keep the embedding model between restarts
+    depends_on:
+      - ollama                     # start Ollama first
+
+volumes:
+  ollama_models:
+  hf_cache:

@@ -6,4 +6,9 @@ import config
 
 
 def get_llm():
-    return ChatOllama(model=config.LLM_MODEL, temperature=0, reasoning=False)
+    return ChatOllama(
+        model=config.LLM_MODEL,
+        base_url=config.OLLAMA_URL,   # localhost on the Mac, the ollama container in Docker
+        temperature=0,
+        reasoning=False,
+    )
