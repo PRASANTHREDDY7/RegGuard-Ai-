@@ -12,3 +12,4 @@ lxml
 langchain-huggingface
 langchain-qdrant
 langchain_ollama
+rank_bm25

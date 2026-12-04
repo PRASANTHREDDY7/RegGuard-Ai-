@@ -1,0 +1,20 @@
+[
+  {"question": "How many business days does a company have to disclose a material cybersecurity incident on Form 8-K?", "expected": ["SEC-2023-CYBER-RULE"]},
+  {"question": "When must a company report a serious hack?", "expected": ["SEC-2023-CYBER-RULE", "POL-CYB-001_v2025"]},
+  {"question": "When must the materiality determination for a cybersecurity incident be made?", "expected": ["SEC-2023-CYBER-RULE"]},
+  {"question": "Can the Attorney General delay disclosure of a cybersecurity incident for national security?", "expected": ["SEC-2023-CYBER-RULE"]},
+  {"question": "What must a company describe about board oversight of cybersecurity risk in its annual report?", "expected": ["SEC-2023-CYBER-RULE"]},
+  {"question": "How quickly must customers be notified after their sensitive information is accessed without authorization?", "expected": ["SEC-2024-REG-SP-AMENDMENTS"]},
+  {"question": "How fast must a service provider notify a broker-dealer about a security breach?", "expected": ["SEC-2024-REG-SP-AMENDMENTS"]},
+  {"question": "What must an incident response program include under Regulation S-P?", "expected": ["SEC-2024-REG-SP-AMENDMENTS"]},
+  {"question": "What counts as sensitive customer information?", "expected": ["SEC-2024-REG-SP-AMENDMENTS"]},
+  {"question": "What privacy notice must a broker-dealer give a customer when the relationship begins?", "expected": ["SEC-2000-REG-SP", "SEC-2024-REG-SP-AMENDMENTS"]},
+  {"question": "What did the 2018 Commission guidance say about insider trading around cybersecurity incidents?", "expected": ["SEC-2018-CYBER-GUIDANCE"]},
+  {"question": "What did the 2011 SEC staff guidance say about disclosing cybersecurity risks?", "expected": ["SEC-2011-CF-TOPIC2"]},
+  {"question": "Who decides whether a cybersecurity incident is material at ABC Financial?", "expected": ["POL-CYB-001_v2023", "POL-CYB-001_v2025"]},
+  {"question": "Who reports cybersecurity risks to ABC's board?", "expected": ["POL-CYB-001_v2023", "POL-CYB-001_v2025"]},
+  {"question": "How long do vendors have to tell ABC about a security breach?", "expected": ["POL-VEN-004_v2023", "POL-VEN-004_v2025"]},
+  {"question": "How many days does ABC take to notify customers of a data breach?", "expected": ["POL-PRV-002_v2023", "POL-PRV-002_v2025"]},
+  {"question": "How often is ABC's incident response program tested?", "expected": ["POL-IR-003_v2025"]},
+  {"question": "Does ABC's incident response program cover incidents at outside vendors?", "expected": ["POL-IR-003_v2025"]}
+]
